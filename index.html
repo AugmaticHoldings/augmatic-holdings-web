@@ -13,15 +13,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 <style>
   :root{
-    --paper:#F6F8FB;
-    --paper-2:#FFFFFF;
-    --ink:#0B0D10;
-    --ink-2:#1E293B;
-    --muted:#64748B;
-    --line:rgba(11,13,16,.12);
-    --line-soft:rgba(11,13,16,.07);
+    color-scheme:dark;
+    --paper:#0B0D10;
+    --paper-2:#121820;
+    --ink:#F8FAFC;
+    --ink-2:#CBD5E1;
+    --muted:#94A3B8;
+    --line:rgba(248,250,252,.14);
+    --line-soft:rgba(248,250,252,.08);
     --cyan:#00CAFC;
-    --cyan-deep:#0891B2;
+    --cyan-deep:#22D3EE;
     --cyan-light:#7DE8FF;
     --cobalt:#2563EB;
     --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
@@ -45,8 +46,8 @@
     display:flex;
     flex-direction:column;
     background:
-      radial-gradient(1100px 560px at 84% -14%, rgba(0,202,252,.12) 0%, rgba(0,202,252,0) 60%),
-      radial-gradient(900px 520px at -8% 8%, rgba(37,99,235,.08) 0%, rgba(37,99,235,0) 58%),
+      radial-gradient(1100px 560px at 84% -14%, rgba(0,202,252,.14) 0%, rgba(0,202,252,0) 60%),
+      radial-gradient(900px 520px at -8% 8%, rgba(37,99,235,.16) 0%, rgba(37,99,235,0) 58%),
       var(--paper);
     color:var(--ink);
     font-family:var(--sans);
@@ -58,13 +59,15 @@
   }
 
   main{
+    position:relative;
+    z-index:1;
     flex:1;
     display:flex;
     flex-direction:column;
     min-height:0;
   }
 
-  ::selection{background:rgba(0,202,252,.26);color:var(--ink)}
+  ::selection{background:rgba(0,202,252,.3);color:#0B0D10}
 
   a{color:inherit;text-decoration:none}
 
@@ -91,7 +94,7 @@
     position:sticky;
     top:0;
     z-index:60;
-    background:rgba(255,255,255,.78);
+    background:rgba(11,13,16,.74);
     backdrop-filter:blur(16px) saturate(150%);
     -webkit-backdrop-filter:blur(16px) saturate(150%);
     border-bottom:1px solid var(--line-soft);
@@ -110,6 +113,7 @@
     flex:none;
     display:block;
     border-radius:8px;
+    box-shadow:0 0 0 1px rgba(248,250,252,.14), 0 0 22px rgba(0,202,252,.16);
   }
   .brand-text{display:flex;flex-direction:column;line-height:1}
   .brand-name{
@@ -177,7 +181,7 @@
   }
 
   .signal-foil{
-    background-image:linear-gradient(102deg,#0891B2 0%,#00A7D6 26%,#00CAFC 52%,#2563EB 100%);
+    background-image:linear-gradient(102deg,#22D3EE 0%,#00CAFC 42%,#38BDF8 68%,#3B82F6 100%);
     -webkit-background-clip:text;
     background-clip:text;
     -webkit-text-fill-color:transparent;
@@ -212,7 +216,7 @@
     letter-spacing:-.01em;
     color:var(--ink);
     padding-bottom:6px;
-    border-bottom:1px solid rgba(8,145,178,.5);
+    border-bottom:1px solid rgba(0,202,252,.45);
     transition:color .3s var(--ease), border-color .3s var(--ease);
     word-break:break-word;
   }
@@ -260,10 +264,9 @@
     pointer-events:none;
     border-radius:14px;
     box-shadow:
-      0 0 18px 10px rgba(246,248,251,.95),
-      0 0 36px 22px rgba(246,248,251,.75),
-      0 0 64px 40px rgba(246,248,251,.45),
-      0 0 100px 58px rgba(246,248,251,.22);
+      0 0 0 1px rgba(0,202,252,.10),
+      0 0 42px 4px rgba(0,202,252,.14),
+      0 30px 90px 4px rgba(0,0,0,.55);
   }
 
   /* hero standard — crisp inside, interactive field */
@@ -278,8 +281,8 @@
     background:
       radial-gradient(460px 340px at var(--mx) var(--my), rgba(0,202,252,.34), rgba(0,202,252,.10) 42%, transparent 72%),
       radial-gradient(600px 420px at 18% 108%, rgba(37,99,235,.28), transparent 62%),
-      linear-gradient(165deg,#141B24 0%,#0B0D10 46%,#06080A 100%);
-    border:1px solid rgba(0,202,252,.16);
+      linear-gradient(165deg,#1A2230 0%,#10161F 46%,#070A0E 100%);
+    border:1px solid rgba(0,202,252,.24);
     outline:none;
     border-radius:14px;
     padding:clamp(36px,4vw,56px) clamp(28px,3.6vw,48px);
@@ -438,7 +441,14 @@
     padding:24px 24px 22px;
     border:1px solid var(--line-soft);
     border-radius:12px;
-    background:linear-gradient(135deg,rgba(255,255,255,.92),rgba(246,248,251,.7));
+    background:linear-gradient(135deg,rgba(255,255,255,.055),rgba(255,255,255,.015));
+    box-shadow:0 18px 50px -34px rgba(0,0,0,.8);
+    transition:border-color .3s var(--ease), transform .3s var(--ease), box-shadow .3s var(--ease);
+  }
+  .ind-card:hover{
+    border-color:rgba(0,202,252,.42);
+    transform:translateY(-2px);
+    box-shadow:0 22px 60px -32px rgba(0,0,0,.9), 0 0 0 1px rgba(0,202,252,.12);
   }
   .ind-card .idx{
     display:block;
@@ -467,9 +477,11 @@
     --mx: 70%;
     --my: 30%;
     position:relative;
+    z-index:1;
     margin-top:auto;
     overflow:hidden;
     color:#F8FAFC;
+    border-top:1px solid var(--line-soft);
     background:
       radial-gradient(640px 420px at var(--mx) var(--my), rgba(0,202,252,.20), rgba(0,202,252,.06) 42%, transparent 70%),
       radial-gradient(900px 520px at 82% -8%, rgba(37,99,235,.26), transparent 58%),
@@ -481,11 +493,10 @@
     content:"";
     position:absolute;
     left:0;right:0;top:0;
-    height:120px;
+    height:140px;
     pointer-events:none;
     z-index:1;
-    background:linear-gradient(180deg, rgba(246,248,251,.10), rgba(246,248,251,0) 100%);
-    mix-blend-mode:soft-light;
+    background:linear-gradient(180deg, rgba(0,202,252,.10), rgba(0,202,252,0) 100%);
   }
   .ink-band::after{
     content:"";
@@ -656,9 +667,112 @@
     .brand-name{font-size:1.12rem}
     .ind-grid{grid-template-columns:minmax(0,1fr)}
   }
+
+  /* ---------- AMBIENT BACKGROUND + SIDE RAILS ---------- */
+  .bg-decor{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+  .bg-grid{
+    position:absolute;inset:0;
+    background-image:
+      linear-gradient(rgba(148,163,184,.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148,163,184,.08) 1px, transparent 1px);
+    background-size:72px 72px;
+    -webkit-mask-image:radial-gradient(ellipse 86% 74% at 50% 30%, #000 22%, transparent 80%);
+    mask-image:radial-gradient(ellipse 86% 74% at 50% 30%, #000 22%, transparent 80%);
+  }
+  .bg-glow{position:absolute;border-radius:50%}
+  .bg-glow-a{width:560px;height:560px;left:-220px;top:-160px;background:radial-gradient(circle, rgba(37,99,235,.26), transparent 66%)}
+  .bg-glow-b{width:700px;height:700px;right:-260px;top:12%;background:radial-gradient(circle, rgba(0,202,252,.15), transparent 68%)}
+  .bg-glow-c{width:580px;height:580px;left:36%;bottom:-320px;background:radial-gradient(circle, rgba(37,99,235,.18), transparent 66%)}
+  .rail{
+    position:absolute;top:0;bottom:0;width:60px;
+    display:flex;flex-direction:column;align-items:center;justify-content:space-between;
+    padding:112px 0 86px;
+  }
+  .rail-left{left:0;border-right:1px solid rgba(148,163,184,.10)}
+  .rail-right{right:0;border-left:1px solid rgba(148,163,184,.10)}
+  .rail-text{
+    writing-mode:vertical-rl;
+    font-family:var(--mono);font-size:.58rem;letter-spacing:.44em;text-transform:uppercase;
+    color:rgba(148,163,184,.55);white-space:nowrap;
+  }
+  .rail-left .rail-text{transform:rotate(180deg)}
+  .rail-ticks{
+    position:relative;flex:1;width:32px;min-height:110px;margin:16px 0;
+    -webkit-mask-image:linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
+    mask-image:linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
+  }
+  .rail-ticks::before,.rail-ticks::after{content:"";position:absolute;top:0;bottom:0}
+  .rail-ticks::before{width:13px;background:repeating-linear-gradient(to bottom, rgba(148,163,184,.36) 0 1px, transparent 1px 12px)}
+  .rail-ticks::after{width:28px;background:repeating-linear-gradient(to bottom, rgba(0,202,252,.42) 0 1px, transparent 1px 60px)}
+  .rail-left .rail-ticks{align-self:flex-end}
+  .rail-left .rail-ticks::before,.rail-left .rail-ticks::after{right:0}
+  .rail-right .rail-ticks{align-self:flex-start}
+  .rail-right .rail-ticks::before,.rail-right .rail-ticks::after{left:0}
+  .frame{
+    position:absolute;inset:84px 78px;border:1px solid rgba(148,163,184,.08);
+    border-radius:12px;
+  }
+  .frame .corner{
+    position:absolute;width:14px;height:14px;border:0 solid rgba(0,202,252,.5);
+  }
+  .frame .tl{top:-1px;left:-1px;border-top-width:1px;border-left-width:1px;border-top-left-radius:12px}
+  .frame .tr{top:-1px;right:-1px;border-top-width:1px;border-right-width:1px;border-top-right-radius:12px}
+  .frame .bl{bottom:-1px;left:-1px;border-bottom-width:1px;border-left-width:1px;border-bottom-left-radius:12px}
+  .frame .br{bottom:-1px;right:-1px;border-bottom-width:1px;border-right-width:1px;border-bottom-right-radius:12px}
+  .fdot{
+    position:absolute;border-radius:50%;
+    background:radial-gradient(circle at 35% 35%, #D9F8FF, #00CAFC 55%, transparent 76%);
+    box-shadow:0 0 16px rgba(0,202,252,.55);opacity:.55;
+    animation:drift 16s ease-in-out infinite;
+  }
+  .fdot:nth-of-type(1){width:6px;height:6px;left:20px;top:24%}
+  .fdot:nth-of-type(2){width:4px;height:4px;left:40px;top:46%;animation-delay:-4s}
+  .fdot:nth-of-type(3){width:8px;height:8px;left:16px;top:68%;animation-delay:-9s}
+  .fdot:nth-of-type(4){width:5px;height:5px;right:22px;top:30%;animation-delay:-2s}
+  .fdot:nth-of-type(5){width:7px;height:7px;right:38px;top:52%;animation-delay:-7s}
+  .fdot:nth-of-type(6){width:4px;height:4px;right:18px;top:74%;animation-delay:-12s}
+  .fdot:nth-of-type(7){width:5px;height:5px;left:96px;top:17%;animation-delay:-5s}
+  .fdot:nth-of-type(8){width:4px;height:4px;right:100px;top:62%;animation-delay:-10s}
+  @keyframes drift{
+    0%,100%{transform:translate3d(0,0,0);opacity:.45}
+    50%{transform:translate3d(0,-14px,0);opacity:.85}
+  }
+  @media (max-width:1380px){.frame{display:none}}
+  @media (max-width:1160px){.rail,.fdot{display:none}}
+  @media (prefers-reduced-motion:reduce){.fdot{animation:none}}
 </style>
 </head>
 <body>
+
+  <!-- ===== AMBIENT DECOR (fixed, behind content) ===== -->
+  <div class="bg-decor" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-a"></div>
+    <div class="bg-glow bg-glow-b"></div>
+    <div class="bg-glow bg-glow-c"></div>
+    <aside class="rail rail-left">
+      <span class="rail-text">Augmatic Holdings · Est. 2026 · New York</span>
+      <span class="rail-ticks"></span>
+    </aside>
+    <aside class="rail rail-right">
+      <span class="rail-ticks"></span>
+      <span class="rail-text">Augment · Automate · Operate · Technology Holdings</span>
+    </aside>
+    <div class="frame">
+      <span class="corner tl"></span>
+      <span class="corner tr"></span>
+      <span class="corner bl"></span>
+      <span class="corner br"></span>
+    </div>
+    <i class="fdot"></i>
+    <i class="fdot"></i>
+    <i class="fdot"></i>
+    <i class="fdot"></i>
+    <i class="fdot"></i>
+    <i class="fdot"></i>
+    <i class="fdot"></i>
+    <i class="fdot"></i>
+  </div>
 
   <!-- ===== HEADER ===== -->
   <header class="nav">
