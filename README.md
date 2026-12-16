@@ -9,7 +9,9 @@ Public site for **Augmatic Holdings LLC** → [augmaticholdings.com](https://aug
 | **Name** | Augmatic Holdings |
 | **Line** | Technology holdings. Built to operate. |
 | **Standard** | Augmented by design. Automated by default. |
-| **Mark** | Architectural AH monogram (white A over Electric Cyan H, obsidian tile) |
+| **Mark** | AH monogram + snow-capped mountain peak (Obsidian tile, white A, Electric Cyan H) |
+| **Palette** | Obsidian `#0B0D10` · White · Slate Titanium `#64748B` · Electric Cyan `#00CAFC` · Signal Cobalt `#2563EB` |
+| **Type** | Inter (headlines/body) + JetBrains Mono (labels) |
 | **Contact** | purchasing@augmaticholdings.com |
 
 ## Pages
@@ -21,7 +23,19 @@ Public site for **Augmatic Holdings LLC** → [augmaticholdings.com](https://aug
 | Privacy Policy | `/privacy` |
 | Terms of Service | `/terms` |
 
-Legal pages are also linked in the footer of every page. Brand assets: `logo-mark.svg`, `favicon.svg`, `logo.svg`.
+Legal pages are linked in the footer of every page.
+
+## Logo assets
+
+| File | Use |
+|---|---|
+| `logo-mark.png` | Header mark (transparent background, 512px) |
+| `favicon.png` | Browser favicon |
+| `logo-lockup.png` | Horizontal full lockup (icon + wordmark + underline) |
+| `logo-stacked.png` | Vertical stacked lockup |
+| `logo-wordmark.png` | Text-only wordmark |
+
+Source pack: `d:\Augmatic Holdings LLC\Brand\new-logo-pack\`.
 
 ## Local
 
@@ -33,4 +47,4 @@ npm start
 
 ## Railway
 
-Deploy from GitHub (`cresculus/augmatic-holdings-web`). Start command is in `package.json`.
+Deploy from GitHub (`AugmaticHoldings/augmatic-holdings-web`, branch `master`). Start command is in `package.json`.
