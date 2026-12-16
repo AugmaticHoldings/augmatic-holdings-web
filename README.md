@@ -8,7 +8,7 @@ Public site for **Augmatic Holdings LLC** → [augmaticholdings.com](https://aug
 |---|---|
 | **Name** | Augmatic Holdings |
 | **Line** | Technology holdings. Built to operate. |
-| **Standard** | Augmented by design. Automated by default. |
+| **Standard** | Augment. Automate. Operate. |
 | **Mark** | AH monogram + snow-capped mountain peak (Obsidian tile, white A, Electric Cyan H) |
 | **Palette** | Obsidian `#0B0D10` · White · Slate Titanium `#64748B` · Electric Cyan `#00CAFC` · Signal Cobalt `#2563EB` |
 | **Type** | Inter (headlines/body) + JetBrains Mono (labels) |
