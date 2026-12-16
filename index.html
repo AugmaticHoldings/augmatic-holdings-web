@@ -438,6 +438,79 @@
   /* ---------- SECTIONS ---------- */
   .section{padding:clamp(60px,9vh,100px) 0;scroll-margin-top:92px}
 
+  /* ---------- INDUSTRIES ---------- */
+  .industries{padding:0 0 clamp(48px,7vh,84px)}
+  .ind-head{
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:20px 40px;
+    flex-wrap:wrap;
+    margin-bottom:26px;
+  }
+  .ind-head h2{
+    margin:0;
+    font-weight:800;
+    font-size:clamp(1.8rem,3.6vw,2.6rem);
+    letter-spacing:-.04em;
+    line-height:1.08;
+  }
+  .ind-link{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    font-family:var(--mono);
+    font-size:.66rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--cyan-deep);
+    padding-bottom:4px;
+    border-bottom:1px solid rgba(8,145,178,.4);
+    transition:color .25s var(--ease), border-color .25s var(--ease);
+  }
+  .ind-link svg{transition:transform .3s var(--ease)}
+  .ind-link:hover{color:var(--ink);border-color:var(--ink)}
+  .ind-link:hover svg{transform:translateX(3px)}
+  .ind-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:14px;
+  }
+  .ind-card{
+    display:block;
+    padding:24px 24px 22px;
+    border:1px solid var(--line-soft);
+    border-radius:12px;
+    background:linear-gradient(135deg,rgba(255,255,255,.92),rgba(246,248,251,.7));
+    transition:border-color .35s var(--ease), transform .35s var(--ease), box-shadow .35s var(--ease);
+  }
+  .ind-card:hover{
+    border-color:rgba(0,202,252,.45);
+    transform:translateY(-2px);
+    box-shadow:0 18px 40px -28px rgba(11,13,16,.35), 0 0 0 1px rgba(0,202,252,.1);
+  }
+  .ind-card .idx{
+    display:block;
+    font-family:var(--mono);
+    font-size:.68rem;
+    letter-spacing:.16em;
+    color:var(--cyan-deep);
+    margin-bottom:9px;
+  }
+  .ind-card h3{
+    margin:0 0 7px;
+    font-size:1.18rem;
+    font-weight:700;
+    letter-spacing:-.02em;
+    line-height:1.15;
+  }
+  .ind-card p{
+    margin:0;
+    font-size:.92rem;
+    line-height:1.62;
+    color:var(--muted);
+  }
+
   /* ---------- INK BAND (contact + footer) ---------- */
   .ink-band{
     --mx: 70%;
@@ -629,6 +702,7 @@
     .nav-links{display:none}
     .brand-mark{width:32px;height:32px}
     .brand-name{font-size:1.12rem}
+    .ind-grid{grid-template-columns:minmax(0,1fr)}
   }
 </style>
 </head>
@@ -720,6 +794,50 @@
               Augment. <em>Automate. Operate.</em>
             </p>
           </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INDUSTRIES ===== -->
+    <section class="industries" id="industries">
+      <div class="wrap">
+        <div class="ind-head reveal">
+          <div>
+            <p class="eyebrow label">Industries</p>
+            <h2>Technology, built to operate.</h2>
+          </div>
+          <a class="ind-link" href="/industries.html">
+            See all industries
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2.5 8h11M9.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="ind-grid">
+          <a class="ind-card reveal" href="/industries.html#private-ai-hardware">
+            <span class="idx">01</span>
+            <h3>Private AI Hardware</h3>
+            <p>Purpose-built local AI appliances and compute hardware for businesses that want private, on-premise intelligence without sending sensitive data to the cloud.</p>
+          </a>
+
+          <a class="ind-card reveal" href="/industries.html#msp-saas-products">
+            <span class="idx">02</span>
+            <h3>MSP SaaS Products</h3>
+            <p>Cloud software for managed service providers and IT teams — automating reporting, device lifecycle, endpoint health, and day-to-day service delivery.</p>
+          </a>
+
+          <a class="ind-card reveal" href="/industries.html#cloud-agents">
+            <span class="idx">03</span>
+            <h3>Cloud Agents</h3>
+            <p>Autonomous software agents that handle repetitive cloud work — monitoring, triage, follow-ups, and workflow automation — with clear guardrails.</p>
+          </a>
+
+          <a class="ind-card reveal" href="/industries.html#mobile-applications">
+            <span class="idx">04</span>
+            <h3>Mobile Applications</h3>
+            <p>Custom iOS and Android apps that put business tools, field workflows, and customer experiences in the palm of the user’s hand, connected to the back office.</p>
+          </a>
         </div>
       </div>
     </section>
