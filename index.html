@@ -128,51 +128,6 @@
     margin-top:5px;
   }
 
-  .nav-links{
-    display:flex;
-    align-items:center;
-    gap:36px;
-    font-size:.95rem;
-    color:var(--muted);
-  }
-  .nav-links a{
-    position:relative;
-    padding:4px 0;
-    transition:color .25s var(--ease);
-  }
-  .nav-links a::after{
-    content:"";
-    position:absolute;
-    left:0;right:100%;bottom:0;
-    height:2px;
-    background:linear-gradient(90deg,var(--cyan),var(--cobalt));
-    transition:right .35s var(--ease);
-  }
-  .nav-links a:hover{color:var(--ink)}
-  .nav-links a:hover::after{right:0}
-
-  .nav-cta{
-    display:inline-flex;
-    align-items:center;
-    gap:10px;
-    font-size:.92rem;
-    font-weight:500;
-    letter-spacing:.01em;
-    color:var(--ink);
-    padding-bottom:5px;
-    border-bottom:1px solid var(--line);
-    transition:border-color .25s var(--ease), color .25s var(--ease);
-    white-space:nowrap;
-  }
-  .nav-cta .dot{
-    width:6px;height:6px;border-radius:50%;
-    background:var(--cyan);
-    box-shadow:0 0 0 3px rgba(0,202,252,.18);
-  }
-  .nav-cta svg{transition:transform .3s var(--ease)}
-  .nav-cta:hover{border-color:var(--cyan-deep);color:var(--cyan-deep)}
-  .nav-cta:hover svg{transform:translate(2px,-2px)}
-
   /* ---------- HERO ---------- */
   .hero{
     flex:1;
@@ -455,22 +410,14 @@
     letter-spacing:-.04em;
     line-height:1.08;
   }
-  .ind-link{
-    display:inline-flex;
-    align-items:center;
-    gap:9px;
-    font-family:var(--mono);
-    font-size:.66rem;
-    letter-spacing:.18em;
-    text-transform:uppercase;
-    color:var(--cyan-deep);
-    padding-bottom:4px;
-    border-bottom:1px solid rgba(8,145,178,.4);
-    transition:color .25s var(--ease), border-color .25s var(--ease);
+  .ind-intro{
+    max-width:62ch;
+    margin:14px 0 0;
+    font-size:clamp(.98rem,1.2vw,1.05rem);
+    line-height:1.68;
+    color:var(--muted);
+    text-wrap:pretty;
   }
-  .ind-link svg{transition:transform .3s var(--ease)}
-  .ind-link:hover{color:var(--ink);border-color:var(--ink)}
-  .ind-link:hover svg{transform:translateX(3px)}
   .ind-grid{
     display:grid;
     grid-template-columns:repeat(2,minmax(0,1fr));
@@ -482,12 +429,6 @@
     border:1px solid var(--line-soft);
     border-radius:12px;
     background:linear-gradient(135deg,rgba(255,255,255,.92),rgba(246,248,251,.7));
-    transition:border-color .35s var(--ease), transform .35s var(--ease), box-shadow .35s var(--ease);
-  }
-  .ind-card:hover{
-    border-color:rgba(0,202,252,.45);
-    transform:translateY(-2px);
-    box-shadow:0 18px 40px -28px rgba(11,13,16,.35), 0 0 0 1px rgba(0,202,252,.1);
   }
   .ind-card .idx{
     display:block;
@@ -699,7 +640,6 @@
 
   @media (max-width:760px){
     .nav-inner{height:68px}
-    .nav-links{display:none}
     .brand-mark{width:32px;height:32px}
     .brand-name{font-size:1.12rem}
     .ind-grid{grid-template-columns:minmax(0,1fr)}
@@ -708,7 +648,7 @@
 </head>
 <body>
 
-  <!-- ===== NAV ===== -->
+  <!-- ===== HEADER ===== -->
   <header class="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="/" aria-label="Augmatic Holdings — home">
@@ -717,19 +657,6 @@
           <span class="brand-name">Augmatic</span>
           <span class="brand-sub">Holdings</span>
         </span>
-      </a>
-
-      <nav class="nav-links" aria-label="Primary">
-        <a href="/industries.html">Industries</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <a class="nav-cta" href="#contact">
-        <span class="dot" aria-hidden="true"></span>
-        Get in touch
-        <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-          <path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
       </a>
     </div>
   </header>
@@ -760,7 +687,7 @@
               </svg>
             </a>
 
-            <a class="ghost-link" href="/industries.html">
+            <a class="ghost-link" href="#industries">
               View industries
               <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                 <path d="M2.5 8h11M9.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -803,41 +730,36 @@
       <div class="wrap">
         <div class="ind-head reveal">
           <div>
-            <p class="eyebrow label">Industries</p>
-            <h2>Technology, built to operate.</h2>
+            <p class="eyebrow label">Portfolio</p>
+            <h2>Industries</h2>
+            <p class="ind-intro">Augmatic Holdings builds and backs technology companies across four focused areas — private AI hardware, MSP software, cloud agents, and mobile applications.</p>
           </div>
-          <a class="ind-link" href="/industries.html">
-            See all industries
-            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M2.5 8h11M9.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
         </div>
 
         <div class="ind-grid">
-          <a class="ind-card reveal" href="/industries.html#private-ai-hardware">
+          <article class="ind-card reveal" id="private-ai-hardware">
             <span class="idx">01</span>
             <h3>Private AI Hardware</h3>
-            <p>Purpose-built local AI appliances and compute hardware for businesses that want private, on-premise intelligence without sending sensitive data to the cloud.</p>
-          </a>
+            <p>Purpose-built local AI appliances and compute hardware for businesses that want private, on-premise intelligence without sending sensitive data to the cloud. Designed for teams that need control, security, and predictable performance.</p>
+          </article>
 
-          <a class="ind-card reveal" href="/industries.html#msp-saas-products">
+          <article class="ind-card reveal" id="msp-saas-products">
             <span class="idx">02</span>
             <h3>MSP SaaS Products</h3>
-            <p>Cloud software for managed service providers and IT teams — automating reporting, device lifecycle, endpoint health, and day-to-day service delivery.</p>
-          </a>
+            <p>Cloud software built for managed service providers and IT teams. Tools that automate reporting, device lifecycle, endpoint health, and day-to-day service delivery so a small team can operate like a large one.</p>
+          </article>
 
-          <a class="ind-card reveal" href="/industries.html#cloud-agents">
+          <article class="ind-card reveal" id="cloud-agents">
             <span class="idx">03</span>
             <h3>Cloud Agents</h3>
-            <p>Autonomous software agents that handle repetitive cloud work — monitoring, triage, follow-ups, and workflow automation — with clear guardrails.</p>
-          </a>
+            <p>Autonomous software agents that run in the cloud to handle repetitive business work — monitoring, triage, follow-ups, and workflow automation — with clear guardrails and human approval where it matters.</p>
+          </article>
 
-          <a class="ind-card reveal" href="/industries.html#mobile-applications">
+          <article class="ind-card reveal" id="mobile-applications">
             <span class="idx">04</span>
             <h3>Mobile Applications</h3>
-            <p>Custom iOS and Android apps that put business tools, field workflows, and customer experiences in the palm of the user’s hand, connected to the back office.</p>
-          </a>
+            <p>Custom iOS and Android applications that put business tools, field workflows, and customer experiences in the palm of the user’s hand, connected securely to the same systems that run the back office.</p>
+          </article>
         </div>
       </div>
     </section>

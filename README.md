@@ -18,12 +18,11 @@ Public site for **Augmatic Holdings LLC** → [augmaticholdings.com](https://aug
 
 | Page | Path |
 |---|---|
-| Home | `/` |
-| Industries | `/industries.html` |
+| Home (hero, Industries, Contact) | `/` |
 | Privacy Policy | `/privacy` |
 | Terms of Service | `/terms` |
 
-Legal pages are linked in the footer of every page.
+The Industries section lives on the home page at `/#industries`; `/industries.html` is a redirect to it. Top navigation is intentionally omitted — brand mark only. Legal pages are linked in the footer of every page.
 
 ## Logo assets
 

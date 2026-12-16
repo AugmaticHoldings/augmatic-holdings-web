@@ -60,26 +60,12 @@ a{color:inherit;text-decoration:none}
   -webkit-backdrop-filter:blur(16px) saturate(150%);
   border-bottom:1px solid var(--line-soft);
 }
-.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:80px}
+.nav-inner{display:flex;align-items:center;gap:24px;height:80px}
 .brand{display:flex;align-items:center;gap:13px}
 .brand-mark{width:36px;height:36px;flex:none;display:block;border-radius:8px}
 .brand-text{display:flex;flex-direction:column;line-height:1}
 .brand-name{font-weight:800;font-size:1.36rem;letter-spacing:-.02em}
 .brand-sub{font-family:var(--mono);font-weight:500;font-size:.6rem;letter-spacing:.36em;text-transform:uppercase;color:var(--muted);margin-top:5px}
-.nav-links{display:flex;align-items:center;gap:36px;font-size:.95rem;color:var(--muted)}
-.nav-links a{position:relative;padding:4px 0;transition:color .25s var(--ease)}
-.nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:linear-gradient(90deg,var(--cyan),var(--cobalt));transition:right .35s var(--ease)}
-.nav-links a:hover{color:var(--ink)}
-.nav-links a:hover::after{right:0}
-.nav-cta{
-  display:inline-flex;align-items:center;gap:10px;font-size:.92rem;font-weight:500;
-  color:var(--ink);padding-bottom:5px;border-bottom:1px solid var(--line);
-  transition:border-color .25s var(--ease), color .25s var(--ease);white-space:nowrap;
-}
-.nav-cta .dot{width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 3px rgba(0,202,252,.18)}
-.nav-cta svg{transition:transform .3s var(--ease)}
-.nav-cta:hover{border-color:var(--accent);color:var(--accent)}
-.nav-cta:hover svg{transform:translate(2px,-2px)}
 
 main{flex:1;display:flex;flex-direction:column}
 
@@ -141,8 +127,8 @@ main{flex:1;display:flex;flex-direction:column}
 .legal ul,.legal ol{margin:0 0 14px;padding-left:20px;color:var(--muted);font-size:.96rem;line-height:1.72}
 .legal li{margin-bottom:5px}
 .legal li strong{color:var(--ink);font-weight:600}
-.legal a:not(.brand):not(.nav-cta){color:var(--accent);border-bottom:1px solid rgba(8,145,178,.4);transition:border-color .25s var(--ease)}
-.legal a:not(.brand):not(.nav-cta):hover{border-color:var(--accent)}
+.legal a:not(.brand){color:var(--accent);border-bottom:1px solid rgba(8,145,178,.4);transition:border-color .25s var(--ease)}
+.legal a:not(.brand):hover{border-color:var(--accent)}
 
 .legal table{
   width:100%;
@@ -197,7 +183,6 @@ footer{padding:26px 0 34px;border-top:1px solid rgba(248,250,252,.1)}
 
 @media (max-width:760px){
   .nav-inner{height:68px}
-  .nav-links{display:none}
   .brand-mark{width:32px;height:32px}
   .brand-name{font-size:1.12rem}
   .legal td,.legal th{padding:7px 8px}
