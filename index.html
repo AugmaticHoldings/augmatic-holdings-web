@@ -422,9 +422,17 @@
   }
   .ind-grid{
     display:grid;
-    grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-columns:repeat(3,minmax(0,1fr));
     gap:14px;
   }
+  .ind-note{
+    margin:18px 0 0;
+    font-size:.9rem;
+    line-height:1.6;
+    color:var(--muted);
+    max-width:70ch;
+  }
+  .ind-note strong{color:var(--ink-2);font-weight:600}
   .ind-card{
     display:block;
     padding:24px 24px 22px;
@@ -639,6 +647,7 @@
     .hero-standard{width:100%;min-height:clamp(320px,52vw,420px)}
     .hero-standard-line{font-size:clamp(2.4rem,9vw,4rem)}
     .contact-grid{grid-template-columns:minmax(0,1fr);gap:18px}
+    .ind-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
 
   @media (max-width:760px){
@@ -678,8 +687,8 @@
           </h1>
 
           <p class="lede reveal">
-            <strong>Augmatic Holdings LLC</strong> is a New York company for software, hardware,
-            and consulting businesses.
+            <strong>Augmatic Holdings LLC</strong> is a New York company building private AI hardware,
+            private SaaS products, and private mobile applications.
           </p>
 
           <div class="hero-actions reveal">
@@ -735,7 +744,7 @@
           <div>
             <p class="eyebrow label">What we do</p>
             <h2>Industries</h2>
-            <p class="ind-intro">Augmatic Holdings builds and backs technology companies across four focused areas — private AI hardware, SaaS products, cloud agents, and mobile applications.</p>
+            <p class="ind-intro">Augmatic Holdings builds private technology companies across three focused areas — private AI hardware, private SaaS products, and private mobile applications.</p>
           </div>
         </div>
 
@@ -746,24 +755,20 @@
             <p>Purpose-built local AI appliances and compute hardware for businesses that want private, on-premise intelligence without sending sensitive data to the cloud. Designed for teams that need control, security, and predictable performance.</p>
           </article>
 
-          <article class="ind-card reveal" id="saas-products">
+          <article class="ind-card reveal" id="private-saas-products">
             <span class="idx">02</span>
-            <h3>SaaS Products</h3>
-            <p>Cloud software built for managed service providers and IT teams. Tools that automate reporting, device lifecycle, endpoint health, and day-to-day service delivery so a small team can operate like a large one.</p>
+            <h3>Private SaaS Products</h3>
+            <p>Cloud software built for managed service providers and IT teams, with private, tenant-isolated environments by design. Tools that automate reporting, device lifecycle, endpoint health, and day-to-day service delivery so a small team can operate like a large one.</p>
           </article>
 
-          <article class="ind-card reveal" id="cloud-agents">
+          <article class="ind-card reveal" id="private-mobile-applications">
             <span class="idx">03</span>
-            <h3>Cloud Agents</h3>
-            <p>Autonomous software agents that run in the cloud to handle repetitive business work — monitoring, triage, follow-ups, and workflow automation — with clear guardrails and human approval where it matters.</p>
-          </article>
-
-          <article class="ind-card reveal" id="mobile-applications">
-            <span class="idx">04</span>
-            <h3>Mobile Applications</h3>
-            <p>Custom iOS and Android applications that put business tools, field workflows, and customer experiences in the palm of the user’s hand, connected securely to the same systems that run the back office.</p>
+            <h3>Private Mobile Applications</h3>
+            <p>Custom iOS and Android applications that put business tools, field workflows, and customer experiences in the palm of the user’s hand, connected securely to the same private systems that run the back office.</p>
           </article>
         </div>
+
+        <p class="ind-note reveal"><strong>Also built:</strong> cloud agents — autonomous software that handles repetitive work like monitoring, triage, follow-ups, and workflow automation, with clear guardrails and human approval where it matters.</p>
       </div>
     </section>
 
