@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Augmatic Holdings">
+  <rect width="64" height="64" rx="14" fill="#0B0D10"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M32 11 L12 54 M32 11 L52 54" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="butt"/>
+  <path d="M17 22 V51 M47 22 V51 M17 36 H47" fill="none" stroke="#0B0D10" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M17 22 V51 M47 22 V51 M17 36 H47" fill="none" stroke="#00E5FF" stroke-width="4.2" stroke-linecap="butt"/>
+  <rect x="29.4" y="8.4" width="5.2" height="5.2" fill="#00E5FF" transform="rotate(45 32 11)"/>
+</svg>

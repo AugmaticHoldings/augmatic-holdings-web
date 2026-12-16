@@ -9,14 +9,27 @@ Public site for **Augmatic Holdings LLC** → [augmaticholdings.com](https://aug
 | **Name** | Augmatic Holdings |
 | **Line** | Technology holdings. Built to operate. |
 | **Standard** | Augmented by design. Automated by default. |
-| **Mark** | Split ink / gold A (embedded SVG) |
+| **Mark** | Architectural AH monogram (white A over Electric Cyan H, obsidian tile) |
 | **Contact** | purchasing@augmaticholdings.com |
+
+## Pages
+
+| Page | Path |
+|---|---|
+| Home | `/` |
+| Industries | `/industries.html` |
+| Privacy Policy | `/privacy` |
+| Terms of Service | `/terms` |
+
+Legal pages are also linked in the footer of every page. Brand assets: `logo-mark.svg`, `favicon.svg`, `logo.svg`.
 
 ## Local
 
 ```bash
 npm start
 ```
+
+`serve.json` enables clean URLs (`/privacy`, `/terms`).
 
 ## Railway
 

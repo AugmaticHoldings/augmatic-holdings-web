@@ -7,7 +7,7 @@
 <meta name="description" content="Augmatic Holdings industries — private AI hardware, MSP SaaS, cloud agents, apparel, and mobile applications." />
 <meta name="theme-color" content="#F4EFE4" />
 <link rel="canonical" href="https://augmaticholdings.com/industries.html" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23191510'/%3E%3Cpath d='M32 13 51 51H41.5L32 30 22.5 51H13Z' fill='%23C9A15B'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
@@ -235,6 +235,9 @@
     font-size:.78rem;
   }
   .foot-inner .sep{opacity:.4;margin:0 9px}
+  .foot-links{display:flex;align-items:center;gap:22px;font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase}
+  .foot-links a{transition:color .25s var(--ease)}
+  .foot-links a:hover{color:var(--gold-light)}
 
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .85s var(--ease), transform .85s var(--ease)}
   .reveal.in{opacity:1;transform:none}
@@ -259,23 +262,13 @@
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
-      <linearGradient id="mkGold" x1="32" y1="8" x2="58" y2="58" gradientUnits="userSpaceOnUse">
-        <stop offset="0" stop-color="#F3DFAC"/>
-        <stop offset=".38" stop-color="#D9B878"/>
-        <stop offset=".72" stop-color="#B98F4A"/>
-        <stop offset="1" stop-color="#8A6326"/>
-      </linearGradient>
-      <clipPath id="mkL"><rect x="-2" y="-2" width="33.4" height="68"/></clipPath>
-      <clipPath id="mkR"><rect x="32.6" y="-2" width="33" height="68"/></clipPath>
       <symbol id="aug-mark" viewBox="0 0 64 64">
-        <g clip-path="url(#mkL)">
-          <path d="M32 6.5 L57.5 57.5 H46.2 L32 24 L17.8 57.5 H6.5 Z" fill="currentColor"/>
-          <rect x="15" y="41" width="34" height="7.5" fill="currentColor"/>
-        </g>
-        <g clip-path="url(#mkR)">
-          <path d="M32 6.5 L57.5 57.5 H46.2 L32 24 L17.8 57.5 H6.5 Z" fill="url(#mkGold)"/>
-          <rect x="15" y="41" width="34" height="7.5" fill="url(#mkGold)"/>
-        </g>
+        <rect width="64" height="64" rx="14" fill="#0B0D10"/>
+        <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+        <path d="M32 11 L12 54 M32 11 L52 54" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="butt"/>
+        <path d="M17 22 V51 M47 22 V51 M17 36 H47" fill="none" stroke="#0B0D10" stroke-width="9" stroke-linecap="butt"/>
+        <path d="M17 22 V51 M47 22 V51 M17 36 H47" fill="none" stroke="#00E5FF" stroke-width="4.2" stroke-linecap="butt"/>
+        <rect x="29.4" y="8.4" width="5.2" height="5.2" fill="#00E5FF" transform="rotate(45 32 11)"/>
       </symbol>
     </defs>
   </svg>
@@ -372,6 +365,10 @@
     <footer>
       <div class="wrap foot-inner">
         <div>© 2026 Augmatic Holdings LLC<span class="sep">·</span>Suffolk County, NY</div>
+        <nav class="foot-links" aria-label="Legal">
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+        </nav>
       </div>
     </footer>
   </div>
