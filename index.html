@@ -351,21 +351,6 @@
   .email-link:hover{color:var(--cyan-deep);border-color:var(--cyan-deep)}
   .email-link:hover svg{transform:translate(3px,-3px)}
 
-  .ghost-link{
-    display:inline-flex;
-    align-items:center;
-    gap:9px;
-    font-family:var(--mono);
-    font-size:.7rem;
-    letter-spacing:.18em;
-    text-transform:uppercase;
-    color:var(--muted);
-    transition:color .25s var(--ease);
-  }
-  .ghost-link svg{transition:transform .3s var(--ease)}
-  .ghost-link:hover{color:var(--ink)}
-  .ghost-link:hover svg{transform:translateY(3px)}
-
   /* outside-only soft fade into paper (interior stays sharp) */
   .hero-plate{
     position:relative;
@@ -596,186 +581,49 @@
     color:var(--muted);
   }
 
-  /* ---------- PORTFOLIO ---------- */
+  /* ---------- PORTFOLIO (proof) ---------- */
   .portfolio{padding:0 0 clamp(48px,7vh,84px)}
-  .port-card{
-    display:grid;
-    grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);
-    gap:clamp(24px,4vw,56px);
-    align-items:center;
-    padding:clamp(26px,3.4vw,42px);
+  .proof-card{
+    display:block;
+    padding:clamp(24px,3.2vw,36px);
     border:1px solid var(--card-border);
     border-radius:14px;
     background:var(--card-bg);
     box-shadow:var(--card-shadow);
     transition:border-color .3s var(--ease), box-shadow .3s var(--ease);
   }
-  .port-card:hover{border-color:rgba(0,202,252,.46);box-shadow:var(--card-shadow-hover)}
-  .port-card h3{
-    margin:10px 0 12px;
-    font-size:clamp(1.6rem,2.8vw,2.1rem);
+  .proof-card:hover{border-color:rgba(0,202,252,.46);box-shadow:var(--card-shadow-hover)}
+  .proof-card h3{
+    margin:10px 0 10px;
+    font-size:clamp(1.5rem,2.4vw,1.9rem);
     font-weight:800;
     letter-spacing:-.03em;
     line-height:1.08;
   }
-  .port-card p{
+  .proof-card p{
     margin:0;
     font-size:1rem;
     line-height:1.68;
     color:var(--muted);
-    max-width:56ch;
+    max-width:64ch;
   }
-  .port-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-  .chip{
-    font-family:var(--mono);
-    font-size:.64rem;
-    letter-spacing:.12em;
-    text-transform:uppercase;
-    padding:6px 11px;
-    border:1px solid var(--line);
-    border-radius:999px;
-    color:var(--ink-2);
-    white-space:nowrap;
-  }
-  .port-panel{
-    position:relative;
-    overflow:hidden;
-    border-radius:12px;
-    padding:clamp(22px,2.6vw,30px);
-    background:
-      radial-gradient(360px 260px at 80% 8%, rgba(0,202,252,.25), transparent 70%),
-      linear-gradient(165deg,#1A2230 0%,#10161F 50%,#070A0E 100%);
-    border:1px solid rgba(0,202,252,.24);
-    color:#F8FAFC;
-  }
-  .port-panel .label{display:block;color:rgba(248,250,252,.55);margin-bottom:12px}
-  .port-panel strong{
-    display:block;
-    font-size:1.4rem;
-    font-weight:800;
-    letter-spacing:-.02em;
-    line-height:1.1;
-  }
-  .port-panel small{
-    display:block;
-    margin-top:8px;
-    color:rgba(248,250,252,.64);
-    font-size:.88rem;
-    line-height:1.58;
-  }
-  .port-visit{
+  .proof-link{
     display:inline-flex;
     align-items:center;
     gap:8px;
     margin-top:18px;
     font-family:var(--mono);
-    font-size:.68rem;
+    font-size:.7rem;
     letter-spacing:.14em;
     text-transform:uppercase;
-    color:#7DE8FF;
+    color:var(--cyan-deep);
     padding-bottom:4px;
-    border-bottom:1px solid rgba(0,202,252,.5);
+    border-bottom:1px solid var(--link-line);
     transition:color .25s var(--ease), border-color .25s var(--ease);
   }
-  .port-visit:hover{color:#FFFFFF;border-color:#7DE8FF}
-  .port-visit svg{transition:transform .3s var(--ease)}
-  .port-visit:hover svg{transform:translate(2px,-2px)}
-
-  /* ---------- HOW WE WORK ---------- */
-  .approach{padding:0 0 clamp(48px,7vh,84px)}
-  .approach .wrap{display:block}
-  .steps{
-    display:grid;
-    grid-template-columns:repeat(4,minmax(0,1fr));
-    gap:12px;
-    margin-top:24px;
-  }
-  .step{
-    padding:20px 20px 18px;
-    border:1px solid var(--card-border);
-    border-radius:12px;
-    background:var(--card-bg);
-    box-shadow:var(--card-shadow);
-  }
-  .step .idx{
-    display:block;
-    font-family:var(--mono);
-    font-size:.68rem;
-    letter-spacing:.16em;
-    color:var(--cyan-deep);
-    margin-bottom:8px;
-  }
-  .step h3{
-    margin:0 0 6px;
-    font-size:1.02rem;
-    font-weight:700;
-    letter-spacing:-.01em;
-  }
-  .step p{margin:0;font-size:.92rem;line-height:1.6;color:var(--muted)}
-  .approach-note{
-    margin:18px 0 0;
-    font-size:.98rem;
-    line-height:1.62;
-    color:var(--muted);
-    max-width:72ch;
-  }
-  .approach-note strong{color:var(--ink-2);font-weight:600}
-
-  /* ---------- ABOUT ---------- */
-  .about{padding:0 0 clamp(48px,7vh,84px)}
-  .about-grid{
-    display:grid;
-    grid-template-columns:180px minmax(0,1fr);
-    gap:clamp(24px,4vw,60px);
-    align-items:start;
-  }
-  .about-body h2,
-  .approach-body h2{
-    margin:0;
-    font-weight:800;
-    font-size:clamp(1.8rem,3.6vw,2.6rem);
-    letter-spacing:-.04em;
-    line-height:1.08;
-  }
-  .about-body p,
-  .approach-body p.lead{
-    max-width:64ch;
-    margin:14px 0 0;
-    font-size:clamp(1.02rem,1.25vw,1.1rem);
-    line-height:1.7;
-    color:var(--muted);
-    text-wrap:pretty;
-  }
-  .about-body p strong{color:var(--ink);font-weight:600}
-  .fact-grid{
-    display:grid;
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:12px;
-    margin:26px 0 0;
-  }
-  .fact{
-    padding:14px 16px;
-    border:1px solid var(--card-border);
-    border-radius:10px;
-    background:var(--card-bg);
-  }
-  .fact dt{
-    font-family:var(--mono);
-    font-size:.62rem;
-    letter-spacing:.16em;
-    text-transform:uppercase;
-    color:var(--muted);
-  }
-  .fact dd{margin:6px 0 0;font-size:.98rem;font-weight:600;color:var(--ink);line-height:1.4}
-  @media (max-width:960px){
-    .port-card{grid-template-columns:minmax(0,1fr)}
-    .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .about-grid{grid-template-columns:minmax(0,1fr);gap:14px}
-  }
-  @media (max-width:560px){
-    .steps{grid-template-columns:minmax(0,1fr)}
-    .fact-grid{grid-template-columns:minmax(0,1fr)}
-  }
+  .proof-link:hover{color:var(--ink);border-color:var(--ink)}
+  .proof-link svg{transition:transform .3s var(--ease)}
+  .proof-link:hover svg{transform:translate(2px,-2px)}
 
   /* ---------- INK BAND (contact + footer) ---------- */
   .ink-band{
@@ -974,7 +822,7 @@
     .ind-grid{grid-template-columns:minmax(0,1fr)}
   }
 
-  /* ---------- AMBIENT BACKGROUND + SIDE RAILS ---------- */
+  /* ---------- AMBIENT BACKGROUND ---------- */
   .bg-decor{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
   .bg-grid{
     position:absolute;inset:0;
@@ -988,96 +836,16 @@
   .bg-glow{position:absolute;border-radius:50%}
   .bg-glow-a{width:560px;height:560px;left:-220px;top:-160px;background:radial-gradient(circle, var(--glow-a), transparent 66%)}
   .bg-glow-b{width:700px;height:700px;right:-260px;top:12%;background:radial-gradient(circle, var(--glow-b), transparent 68%)}
-  .bg-glow-c{width:580px;height:580px;left:36%;bottom:-320px;background:radial-gradient(circle, var(--glow-c), transparent 66%)}
-  .rail{
-    position:fixed;top:0;bottom:0;width:60px;
-    display:flex;flex-direction:column;align-items:center;justify-content:space-between;
-    padding:112px 0 86px;
-  }
-  .rail-left{left:0;border-right:1px solid var(--rail-line)}
-  .rail-right{right:0;border-left:1px solid var(--rail-line)}
-  .rail-text{
-    writing-mode:vertical-rl;
-    font-family:var(--mono);font-size:.58rem;letter-spacing:.44em;text-transform:uppercase;
-    color:var(--rail-text);white-space:nowrap;
-  }
-  .rail-left .rail-text{transform:rotate(180deg)}
-  .rail-ticks{
-    position:relative;flex:1;width:32px;min-height:110px;margin:16px 0;
-    -webkit-mask-image:linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
-    mask-image:linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
-  }
-  .rail-ticks::before,.rail-ticks::after{content:"";position:absolute;top:0;bottom:0}
-  .rail-ticks::before{width:13px;background:repeating-linear-gradient(to bottom, var(--rail-tick) 0 1px, transparent 1px 12px)}
-  .rail-ticks::after{width:28px;background:repeating-linear-gradient(to bottom, var(--rail-tick-accent) 0 1px, transparent 1px 60px)}
-  .rail-left .rail-ticks{align-self:flex-end}
-  .rail-left .rail-ticks::before,.rail-left .rail-ticks::after{right:0}
-  .rail-right .rail-ticks{align-self:flex-start}
-  .rail-right .rail-ticks::before,.rail-right .rail-ticks::after{left:0}
-  .frame{
-    position:fixed;inset:84px 78px;border:1px solid var(--frame-line);
-    border-radius:12px;
-  }
-  .frame .corner{
-    position:absolute;width:14px;height:14px;border:0 solid var(--frame-corner);
-  }
-  .frame .tl{top:-1px;left:-1px;border-top-width:1px;border-left-width:1px;border-top-left-radius:12px}
-  .frame .tr{top:-1px;right:-1px;border-top-width:1px;border-right-width:1px;border-top-right-radius:12px}
-  .frame .bl{bottom:-1px;left:-1px;border-bottom-width:1px;border-left-width:1px;border-bottom-left-radius:12px}
-  .frame .br{bottom:-1px;right:-1px;border-bottom-width:1px;border-right-width:1px;border-bottom-right-radius:12px}
-  .fdot{
-    position:fixed;border-radius:50%;
-    background:radial-gradient(circle at 35% 35%, #D9F8FF, var(--fdot-core) 58%, transparent 78%);
-    box-shadow:0 0 14px var(--fdot-glow);opacity:.7;
-    animation:drift 16s ease-in-out infinite;
-  }
-  .fdot:nth-of-type(1){width:6px;height:6px;left:20px;top:24%}
-  .fdot:nth-of-type(2){width:4px;height:4px;left:40px;top:46%;animation-delay:-4s}
-  .fdot:nth-of-type(3){width:8px;height:8px;left:16px;top:68%;animation-delay:-9s}
-  .fdot:nth-of-type(4){width:5px;height:5px;right:22px;top:30%;animation-delay:-2s}
-  .fdot:nth-of-type(5){width:7px;height:7px;right:38px;top:52%;animation-delay:-7s}
-  .fdot:nth-of-type(6){width:4px;height:4px;right:18px;top:74%;animation-delay:-12s}
-  .fdot:nth-of-type(7){width:5px;height:5px;left:96px;top:17%;animation-delay:-5s}
-  .fdot:nth-of-type(8){width:4px;height:4px;right:100px;top:62%;animation-delay:-10s}
-  @keyframes drift{
-    0%,100%{transform:translate3d(0,0,0);opacity:.45}
-    50%{transform:translate3d(0,-14px,0);opacity:.85}
-  }
-  @media (max-width:1380px){.frame{display:none}}
-  @media (max-width:1160px){.rail,.fdot{display:none}}
-  @media (prefers-reduced-motion:reduce){.fdot{animation:none}}
+  .bg-glow-c{display:none}
 </style>
 </head>
 <body>
 
-  <!-- ===== AMBIENT DECOR (fixed, behind content) ===== -->
+  <!-- ===== AMBIENT BACKGROUND (subtle) ===== -->
   <div class="bg-decor" aria-hidden="true">
     <div class="bg-grid"></div>
     <div class="bg-glow bg-glow-a"></div>
     <div class="bg-glow bg-glow-b"></div>
-    <div class="bg-glow bg-glow-c"></div>
-    <aside class="rail rail-left">
-      <span class="rail-text">Augmatic Holdings · Est. 2026 · New York</span>
-      <span class="rail-ticks"></span>
-    </aside>
-    <aside class="rail rail-right">
-      <span class="rail-ticks"></span>
-      <span class="rail-text">Augment · Automate · Operate · Private Holdings</span>
-    </aside>
-    <div class="frame">
-      <span class="corner tl"></span>
-      <span class="corner tr"></span>
-      <span class="corner bl"></span>
-      <span class="corner br"></span>
-    </div>
-    <i class="fdot"></i>
-    <i class="fdot"></i>
-    <i class="fdot"></i>
-    <i class="fdot"></i>
-    <i class="fdot"></i>
-    <i class="fdot"></i>
-    <i class="fdot"></i>
-    <i class="fdot"></i>
   </div>
 
   <!-- ===== HEADER ===== -->
@@ -1123,13 +891,6 @@
                 <path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </a>
-
-            <a class="ghost-link" href="#industries">
-              View industries
-              <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M2.5 8h11M9.5 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
           </div>
         </div>
 
@@ -1167,9 +928,9 @@
       <div class="wrap">
         <div class="ind-head reveal">
           <div>
-            <p class="eyebrow label">What we do</p>
-            <h2>Industries</h2>
-            <p class="ind-intro">Augmatic Holdings operates private technology businesses across three focused areas — private AI hardware, private SaaS products, and private mobile applications.</p>
+            <p class="eyebrow label">Industries</p>
+            <h2>What we do</h2>
+            <p class="ind-intro">Three focused areas — each built and operated for private use.</p>
           </div>
         </div>
 
@@ -1177,19 +938,19 @@
           <article class="ind-card reveal" id="private-ai-hardware">
             <span class="idx">01</span>
             <h3>Private AI Hardware</h3>
-            <p>Purpose-built local AI appliances and compute hardware for businesses that want private, on-premise intelligence without sending sensitive data to the cloud. Designed for teams that need control, security, and predictable performance.</p>
+            <p>Local AI appliances and compute hardware for businesses that want private, on-premise intelligence without sending sensitive data to the cloud.</p>
           </article>
 
           <article class="ind-card reveal" id="private-saas-products">
             <span class="idx">02</span>
             <h3>Private SaaS Products</h3>
-            <p>Cloud software built for managed service providers and IT teams, with private, tenant-isolated environments by design. Tools that automate reporting, device lifecycle, endpoint health, and day-to-day service delivery so a small team can operate like a large one.</p>
+            <p>Cloud software for managed service providers and IT teams — private, tenant-isolated tools for device lifecycle, reporting, and service delivery.</p>
           </article>
 
           <article class="ind-card reveal" id="private-mobile-applications">
             <span class="idx">03</span>
             <h3>Private Mobile Applications</h3>
-            <p>Custom iOS and Android applications that put business tools, field workflows, and customer experiences in the palm of the user’s hand, connected securely to the same private systems that run the back office.</p>
+            <p>Custom iOS and Android apps that connect field and customer workflows securely to private back-office systems.</p>
           </article>
         </div>
 
@@ -1197,95 +958,27 @@
       </div>
     </section>
 
-    <!-- ===== PORTFOLIO ===== -->
+    <!-- ===== PROOF ===== -->
     <section class="portfolio" id="portfolio">
       <div class="wrap">
         <div class="ind-head reveal">
           <div>
-            <p class="eyebrow label">What we’ve built</p>
-            <h2>Portfolio</h2>
-            <p class="ind-intro">Augmatic Holdings builds and operates its own products. Launched work lives on its own product site; client and private builds are shared with partners under NDA.</p>
+            <p class="eyebrow label">Proof</p>
+            <h2>What we’ve built</h2>
           </div>
         </div>
 
-        <article class="port-card reveal">
-          <div>
-            <p class="label">Featured product</p>
-            <h3>GLOW Ops</h3>
-            <p>Cloud software for IT teams and managed service providers. Built on enterprise endpoint-management APIs, GLOW Ops tracks device lifecycle, fleet health, and refresh scoring — so lean IT teams can see every endpoint, plan hardware refreshes, and run day-to-day service delivery from one place.</p>
-            <div class="port-tags">
-              <span class="chip">Endpoint management</span>
-              <span class="chip">Device lifecycle</span>
-              <span class="chip">Fleet reporting</span>
-              <span class="chip">Refresh scoring</span>
-              <span class="chip">Tenant-isolated</span>
-            </div>
-          </div>
-          <div class="port-panel">
-            <span class="label">Live product</span>
-            <strong>GLOW Ops</strong>
-            <small>Device lifecycle intelligence for IT teams and managed service providers.</small>
-            <a class="port-visit" href="https://getglowop.com" target="_blank" rel="noopener">
-              Visit getglowop.com
-              <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-          </div>
+        <article class="proof-card reveal">
+          <p class="label">Featured product</p>
+          <h3>GLOW Ops</h3>
+          <p>Cloud software for IT teams and managed service providers — device lifecycle, fleet health, and refresh scoring in one place.</p>
+          <a class="proof-link" href="https://getglowop.com" target="_blank" rel="noopener">
+            Visit getglowop.com
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
         </article>
-      </div>
-    </section>
 
-    <!-- ===== HOW WE WORK ===== -->
-    <section class="approach" id="approach">
-      <div class="wrap">
-        <div class="ind-head reveal">
-          <div>
-            <p class="eyebrow label">How we work</p>
-            <h2>From scope to operate</h2>
-            <p class="ind-intro">Every engagement starts with a clear scope and a named point of contact. We keep the team small, the process direct, and the handoff documented.</p>
-          </div>
-        </div>
-
-        <div class="steps">
-          <article class="step reveal">
-            <span class="idx">01</span>
-            <h3>Scope</h3>
-            <p>A short discovery call and a written proposal with goals, timeline, and fixed pricing.</p>
-          </article>
-          <article class="step reveal">
-            <span class="idx">02</span>
-            <h3>Design &amp; build</h3>
-            <p>Architecture, security, and build milestones agreed up front, with regular progress updates.</p>
-          </article>
-          <article class="step reveal">
-            <span class="idx">03</span>
-            <h3>Deploy</h3>
-            <p>Private, tenant-isolated environments — on-premise, cloud, or hybrid — with documentation and handoff.</p>
-          </article>
-          <article class="step reveal">
-            <span class="idx">04</span>
-            <h3>Operate</h3>
-            <p>Ongoing maintenance, monitoring, and improvements under a managed agreement if you want us to run it.</p>
-          </article>
-        </div>
-
-        <p class="approach-note reveal"><strong>Engagements:</strong> fixed-scope builds, ongoing managed deployments, and advisory. Every project is covered by a written agreement.</p>
-      </div>
-    </section>
-
-    <!-- ===== ABOUT ===== -->
-    <section class="about" id="about">
-      <div class="wrap about-grid">
-        <p class="label reveal">About</p>
-        <div class="about-body">
-          <h2 class="reveal">Founder-led. Privately held.</h2>
-          <p class="reveal"><strong>Augmatic Holdings LLC</strong> is a founder-led company. Its management directs strategy, product, and operations across the company — including its GLOW Ops SaaS platform for IT teams and managed service providers. The company builds in private environments, ships its own products, and works with a select group of partners and clients.</p>
-          <dl class="fact-grid reveal">
-            <div class="fact"><dt>Legal entity</dt><dd>Augmatic Holdings LLC</dd></div>
-            <div class="fact"><dt>Structure</dt><dd>New York single-member LLC, founder-led</dd></div>
-            <div class="fact"><dt>Established</dt><dd>2026 · New York</dd></div>
-            <div class="fact"><dt>Focus</dt><dd>Private AI hardware · SaaS · Mobile applications</dd></div>
-          </dl>
-        </div>
+        <p class="ind-note reveal" id="about"><strong>About:</strong> Augmatic Holdings LLC is a founder-led New York company that builds in private environments and operates its own products. Engagements run scope → design &amp; build → deploy → operate, fixed-scope or managed.</p>
       </div>
     </section>
 
