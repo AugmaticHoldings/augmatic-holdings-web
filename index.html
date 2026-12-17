@@ -760,34 +760,140 @@
   .contact-mail:hover svg{transform:translate(3px,-3px)}
 
   /* ---------- FOOTER ---------- */
-  footer{
+  .site-footer{
     position:relative;
     z-index:2;
-    background:transparent;
-    color:rgba(248,250,252,.52);
-    border-top:1px solid rgba(248,250,252,.1);
-    padding:26px 0 34px;
+    padding:0 0 clamp(26px,3.6vw,38px);
   }
-  .foot-inner{
+  .site-footer::before{
+    content:"";
+    position:absolute;
+    top:0;left:0;right:0;
+    height:1px;
+    pointer-events:none;
+    background:linear-gradient(90deg, rgba(0,202,252,0) 0%, rgba(0,202,252,.42) 18%, rgba(125,232,255,.2) 48%, rgba(37,99,235,.34) 80%, rgba(37,99,235,0) 100%);
+  }
+  .foot-main{
     display:flex;
     align-items:center;
     justify-content:space-between;
-    gap:14px 32px;
+    gap:22px 36px;
     flex-wrap:wrap;
-    font-size:.78rem;
+    padding-top:clamp(28px,4vw,42px);
   }
-  .foot-inner .sep{opacity:.4;margin:0 9px}
+  .foot-brand{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    min-width:0;
+  }
+  .foot-mark{
+    width:36px;height:36px;
+    flex:none;
+    display:block;
+    border-radius:8px;
+    box-shadow:0 0 0 1px rgba(0,202,252,.28), 0 0 24px rgba(0,202,252,.22);
+  }
+  .foot-brand-text{display:flex;flex-direction:column;line-height:1}
+  .foot-brand-name{
+    font-family:var(--sans);
+    font-weight:800;
+    font-size:1.14rem;
+    letter-spacing:-.02em;
+    color:#F8FAFC;
+  }
+  .foot-brand-sub{
+    font-family:var(--mono);
+    font-weight:500;
+    font-size:.56rem;
+    letter-spacing:.34em;
+    text-transform:uppercase;
+    color:rgba(248,250,252,.54);
+    margin-top:5px;
+  }
+  .foot-tagline{
+    margin:0 0 0 6px;
+    padding-left:18px;
+    border-left:1px solid rgba(248,250,252,.14);
+    font-family:var(--mono);
+    font-size:.61rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:rgba(248,250,252,.46);
+    white-space:nowrap;
+  }
+  .foot-nav{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+  }
   .foot-links{
     display:flex;
     align-items:center;
-    gap:22px;
+    gap:6px;
+    flex-wrap:wrap;
+  }
+  .foot-links a{
+    display:inline-flex;
+    align-items:center;
+    padding:9px 13px;
+    border-radius:999px;
+    border:1px solid transparent;
     font-family:var(--mono);
-    font-size:.64rem;
+    font-size:.61rem;
+    font-weight:500;
     letter-spacing:.16em;
     text-transform:uppercase;
+    color:rgba(248,250,252,.66);
+    transition:color .25s var(--ease), border-color .25s var(--ease), background .25s var(--ease);
   }
-  .foot-links a{transition:color .25s var(--ease)}
-  .foot-links a:hover{color:var(--cyan-light)}
+  .foot-links a:hover{
+    color:#F8FAFC;
+    border-color:rgba(0,202,252,.32);
+    background:rgba(0,202,252,.08);
+  }
+  .foot-top{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:38px;height:38px;
+    flex:none;
+    border-radius:50%;
+    border:1px solid rgba(248,250,252,.16);
+    color:rgba(248,250,252,.72);
+    transition:color .25s var(--ease), border-color .25s var(--ease), background .25s var(--ease), transform .25s var(--ease), box-shadow .25s var(--ease);
+  }
+  .foot-top:hover{
+    color:#0B0D10;
+    border-color:var(--cyan-light);
+    background:var(--cyan-light);
+    transform:translateY(-2px);
+    box-shadow:0 8px 22px -8px rgba(0,202,252,.55);
+  }
+  .foot-meta{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px 24px;
+    flex-wrap:wrap;
+    margin-top:clamp(24px,3.2vw,34px);
+    padding-top:16px;
+    border-top:1px solid rgba(248,250,252,.08);
+    font-family:var(--mono);
+    font-size:.58rem;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:rgba(248,250,252,.46);
+  }
+  .foot-meta span{display:inline-flex;align-items:center;gap:8px}
+  .foot-meta .dot{
+    width:4px;height:4px;
+    border-radius:50%;
+    display:inline-block;
+    background:rgba(0,202,252,.75);
+    box-shadow:0 0 10px rgba(0,202,252,.6);
+  }
 
   /* ---------- REVEAL ---------- */
   .reveal{
@@ -820,6 +926,9 @@
     .brand-mark{width:32px;height:32px}
     .brand-name{font-size:1.12rem}
     .ind-grid{grid-template-columns:minmax(0,1fr)}
+    .foot-tagline{display:none}
+    .foot-nav{width:100%;justify-content:space-between}
+    .foot-meta{font-size:.54rem;letter-spacing:.1em}
   }
 
   /* ---------- AMBIENT BACKGROUND ---------- */
@@ -1020,13 +1129,31 @@
     </section>
 
     <!-- ===== FOOTER ===== -->
-    <footer>
-      <div class="wrap foot-inner">
-        <div>© 2026 Augmatic Holdings LLC<span class="sep">·</span>Established in New York</div>
-        <nav class="foot-links" aria-label="Legal">
-          <a href="/privacy">Privacy Policy</a>
-          <a href="/terms">Terms of Service</a>
-        </nav>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="foot-main">
+          <a class="foot-brand" href="/" aria-label="Augmatic Holdings — home">
+            <img class="foot-mark" src="/logo-mark.png" alt="" width="34" height="34" />
+            <span class="foot-brand-text">
+              <span class="foot-brand-name">Augmatic</span>
+              <span class="foot-brand-sub">Holdings</span>
+            </span>
+            <span class="foot-tagline">Augment · Automate · Operate</span>
+          </a>
+          <nav class="foot-nav" aria-label="Footer">
+            <div class="foot-links">
+              <a href="/privacy">Privacy Policy</a>
+              <a href="/terms">Terms of Service</a>
+            </div>
+            <a class="foot-top" href="#top" aria-label="Back to top" title="Back to top">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </nav>
+        </div>
+        <div class="foot-meta">
+          <span>© 2026 Augmatic Holdings LLC</span>
+          <span><span class="dot" aria-hidden="true"></span>Established in New York</span>
+        </div>
       </div>
     </footer>
   </div>
