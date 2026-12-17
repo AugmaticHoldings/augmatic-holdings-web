@@ -40,6 +40,7 @@
   }
 
   body{
+    position:relative;
     margin:0;
     min-height:100%;
     min-height:100dvh;
@@ -669,7 +670,7 @@
   }
 
   /* ---------- AMBIENT BACKGROUND + SIDE RAILS ---------- */
-  .bg-decor{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+  .bg-decor{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
   .bg-grid{
     position:absolute;inset:0;
     background-image:
@@ -684,7 +685,7 @@
   .bg-glow-b{width:700px;height:700px;right:-260px;top:12%;background:radial-gradient(circle, rgba(0,202,252,.15), transparent 68%)}
   .bg-glow-c{width:580px;height:580px;left:36%;bottom:-320px;background:radial-gradient(circle, rgba(37,99,235,.18), transparent 66%)}
   .rail{
-    position:absolute;top:0;bottom:0;width:60px;
+    position:fixed;top:0;bottom:0;width:60px;
     display:flex;flex-direction:column;align-items:center;justify-content:space-between;
     padding:112px 0 86px;
   }
@@ -709,7 +710,7 @@
   .rail-right .rail-ticks{align-self:flex-start}
   .rail-right .rail-ticks::before,.rail-right .rail-ticks::after{left:0}
   .frame{
-    position:absolute;inset:84px 78px;border:1px solid rgba(148,163,184,.08);
+    position:fixed;inset:84px 78px;border:1px solid rgba(148,163,184,.08);
     border-radius:12px;
   }
   .frame .corner{
@@ -720,7 +721,7 @@
   .frame .bl{bottom:-1px;left:-1px;border-bottom-width:1px;border-left-width:1px;border-bottom-left-radius:12px}
   .frame .br{bottom:-1px;right:-1px;border-bottom-width:1px;border-right-width:1px;border-bottom-right-radius:12px}
   .fdot{
-    position:absolute;border-radius:50%;
+    position:fixed;border-radius:50%;
     background:radial-gradient(circle at 35% 35%, #D9F8FF, #00CAFC 55%, transparent 76%);
     box-shadow:0 0 16px rgba(0,202,252,.55);opacity:.55;
     animation:drift 16s ease-in-out infinite;
@@ -882,7 +883,7 @@
           </article>
         </div>
 
-        <p class="ind-note reveal"><strong>Also built:</strong> cloud agents — autonomous software that handles repetitive work like monitoring, triage, follow-ups, and workflow automation, with clear guardrails and human approval where it matters.</p>
+        <p class="ind-note reveal"><strong>Also built:</strong> cloud agents, autonomous software that handles repetitive work like monitoring, triage, follow-ups, and workflow automation, with clear guardrails and human approval gates.</p>
       </div>
     </section>
 
