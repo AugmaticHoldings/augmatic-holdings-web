@@ -4,12 +4,41 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Augmatic Holdings — Technology holdings. Built to operate.</title>
-<meta name="description" content="Augmatic Holdings LLC is a New York private holdings company for businesses that augment, automate, and operate private AI hardware, private SaaS products, and private mobile applications." />
+<meta name="description" content="Augmatic Holdings LLC is a New York private holdings company whose businesses augment, automate, and operate private AI hardware, private SaaS products, and private mobile applications." />
 <meta name="theme-color" content="#F4F6F9" />
 <script>
   (function(){try{if(localStorage.getItem('augmatic-theme')==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();
 </script>
 <link rel="canonical" href="https://augmaticholdings.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Augmatic Holdings LLC" />
+<meta property="og:title" content="Augmatic Holdings — Technology holdings. Built to operate." />
+<meta property="og:description" content="A New York private holdings company building private AI hardware, private SaaS products, and private mobile applications." />
+<meta property="og:url" content="https://augmaticholdings.com/" />
+<meta property="og:image" content="https://augmaticholdings.com/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Augmatic Holdings — Technology holdings. Built to operate." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Augmatic Holdings — Technology holdings. Built to operate." />
+<meta name="twitter:description" content="A New York private holdings company building private AI hardware, private SaaS products, and private mobile applications." />
+<meta name="twitter:image" content="https://augmaticholdings.com/og.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Augmatic Holdings LLC",
+  "legalName": "Augmatic Holdings LLC",
+  "url": "https://augmaticholdings.com/",
+  "logo": "https://augmaticholdings.com/logo-mark.png",
+  "foundingDate": "2026",
+  "email": "purchasing@augmaticholdings.com",
+  "description": "Augmatic Holdings LLC is a New York private holdings company whose businesses augment, automate, and operate private AI hardware, private SaaS products, and private mobile applications.",
+  "founder": { "@type": "Person", "name": "Brandon Sardelli", "jobTitle": "Founder & Managing Member" },
+  "knowsAbout": ["Private AI hardware", "Private SaaS products", "Private mobile applications", "Cloud automation agents"],
+  "areaServed": "US"
+}
+</script>
 <link rel="icon" type="image/png" href="/favicon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -568,6 +597,187 @@
     color:var(--muted);
   }
 
+  /* ---------- PORTFOLIO ---------- */
+  .portfolio{padding:0 0 clamp(48px,7vh,84px)}
+  .port-card{
+    display:grid;
+    grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);
+    gap:clamp(24px,4vw,56px);
+    align-items:center;
+    padding:clamp(26px,3.4vw,42px);
+    border:1px solid var(--card-border);
+    border-radius:14px;
+    background:var(--card-bg);
+    box-shadow:var(--card-shadow);
+    transition:border-color .3s var(--ease), box-shadow .3s var(--ease);
+  }
+  .port-card:hover{border-color:rgba(0,202,252,.46);box-shadow:var(--card-shadow-hover)}
+  .port-card h3{
+    margin:10px 0 12px;
+    font-size:clamp(1.6rem,2.8vw,2.1rem);
+    font-weight:800;
+    letter-spacing:-.03em;
+    line-height:1.08;
+  }
+  .port-card p{
+    margin:0;
+    font-size:1rem;
+    line-height:1.68;
+    color:var(--muted);
+    max-width:56ch;
+  }
+  .port-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  .chip{
+    font-family:var(--mono);
+    font-size:.64rem;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    padding:6px 11px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    color:var(--ink-2);
+    white-space:nowrap;
+  }
+  .port-panel{
+    position:relative;
+    overflow:hidden;
+    border-radius:12px;
+    padding:clamp(22px,2.6vw,30px);
+    background:
+      radial-gradient(360px 260px at 80% 8%, rgba(0,202,252,.25), transparent 70%),
+      linear-gradient(165deg,#1A2230 0%,#10161F 50%,#070A0E 100%);
+    border:1px solid rgba(0,202,252,.24);
+    color:#F8FAFC;
+  }
+  .port-panel .label{display:block;color:rgba(248,250,252,.55);margin-bottom:12px}
+  .port-panel strong{
+    display:block;
+    font-size:1.4rem;
+    font-weight:800;
+    letter-spacing:-.02em;
+    line-height:1.1;
+  }
+  .port-panel small{
+    display:block;
+    margin-top:8px;
+    color:rgba(248,250,252,.64);
+    font-size:.88rem;
+    line-height:1.58;
+  }
+  .port-visit{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    margin-top:18px;
+    font-family:var(--mono);
+    font-size:.68rem;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#7DE8FF;
+    padding-bottom:4px;
+    border-bottom:1px solid rgba(0,202,252,.5);
+    transition:color .25s var(--ease), border-color .25s var(--ease);
+  }
+  .port-visit:hover{color:#FFFFFF;border-color:#7DE8FF}
+  .port-visit svg{transition:transform .3s var(--ease)}
+  .port-visit:hover svg{transform:translate(2px,-2px)}
+
+  /* ---------- HOW WE WORK ---------- */
+  .approach{padding:0 0 clamp(48px,7vh,84px)}
+  .approach .wrap{display:block}
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:12px;
+    margin-top:24px;
+  }
+  .step{
+    padding:20px 20px 18px;
+    border:1px solid var(--card-border);
+    border-radius:12px;
+    background:var(--card-bg);
+    box-shadow:var(--card-shadow);
+  }
+  .step .idx{
+    display:block;
+    font-family:var(--mono);
+    font-size:.68rem;
+    letter-spacing:.16em;
+    color:var(--cyan-deep);
+    margin-bottom:8px;
+  }
+  .step h3{
+    margin:0 0 6px;
+    font-size:1.02rem;
+    font-weight:700;
+    letter-spacing:-.01em;
+  }
+  .step p{margin:0;font-size:.92rem;line-height:1.6;color:var(--muted)}
+  .approach-note{
+    margin:18px 0 0;
+    font-size:.98rem;
+    line-height:1.62;
+    color:var(--muted);
+    max-width:72ch;
+  }
+  .approach-note strong{color:var(--ink-2);font-weight:600}
+
+  /* ---------- ABOUT ---------- */
+  .about{padding:0 0 clamp(48px,7vh,84px)}
+  .about-grid{
+    display:grid;
+    grid-template-columns:180px minmax(0,1fr);
+    gap:clamp(24px,4vw,60px);
+    align-items:start;
+  }
+  .about-body h2,
+  .approach-body h2{
+    margin:0;
+    font-weight:800;
+    font-size:clamp(1.8rem,3.6vw,2.6rem);
+    letter-spacing:-.04em;
+    line-height:1.08;
+  }
+  .about-body p,
+  .approach-body p.lead{
+    max-width:64ch;
+    margin:14px 0 0;
+    font-size:clamp(1.02rem,1.25vw,1.1rem);
+    line-height:1.7;
+    color:var(--muted);
+    text-wrap:pretty;
+  }
+  .about-body p strong{color:var(--ink);font-weight:600}
+  .fact-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
+    margin:26px 0 0;
+  }
+  .fact{
+    padding:14px 16px;
+    border:1px solid var(--card-border);
+    border-radius:10px;
+    background:var(--card-bg);
+  }
+  .fact dt{
+    font-family:var(--mono);
+    font-size:.62rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .fact dd{margin:6px 0 0;font-size:.98rem;font-weight:600;color:var(--ink);line-height:1.4}
+  @media (max-width:960px){
+    .port-card{grid-template-columns:minmax(0,1fr)}
+    .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .about-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  }
+  @media (max-width:560px){
+    .steps{grid-template-columns:minmax(0,1fr)}
+    .fact-grid{grid-template-columns:minmax(0,1fr)}
+  }
+
   /* ---------- INK BAND (contact + footer) ---------- */
   .ink-band{
     --mx: 70%;
@@ -903,7 +1113,7 @@
           </h1>
 
           <p class="lede reveal">
-            <strong>Augmatic Holdings LLC</strong> is a New York private holdings company for businesses that
+            <strong>Augmatic Holdings LLC</strong> is a New York private holdings company whose businesses
             augment, automate, and operate private AI hardware, private SaaS products, and private mobile applications.
           </p>
 
@@ -988,6 +1198,98 @@
       </div>
     </section>
 
+    <!-- ===== PORTFOLIO ===== -->
+    <section class="portfolio" id="portfolio">
+      <div class="wrap">
+        <div class="ind-head reveal">
+          <div>
+            <p class="eyebrow label">What we’ve built</p>
+            <h2>Portfolio</h2>
+            <p class="ind-intro">Augmatic Holdings builds and operates its own products. Launched work lives on its own product site; client and private builds are shared with partners under NDA.</p>
+          </div>
+        </div>
+
+        <article class="port-card reveal">
+          <div>
+            <p class="label">Featured product</p>
+            <h3>GLOW Ops</h3>
+            <p>Cloud software for IT teams and managed service providers. Built on enterprise endpoint-management APIs, GLOW Ops tracks device lifecycle, fleet health, and refresh scoring — so lean IT teams can see every endpoint, plan hardware refreshes, and run day-to-day service delivery from one place.</p>
+            <div class="port-tags">
+              <span class="chip">Endpoint management</span>
+              <span class="chip">Device lifecycle</span>
+              <span class="chip">Fleet reporting</span>
+              <span class="chip">Refresh scoring</span>
+              <span class="chip">Tenant-isolated</span>
+            </div>
+          </div>
+          <div class="port-panel">
+            <span class="label">Live product</span>
+            <strong>GLOW Ops</strong>
+            <small>Device lifecycle intelligence for IT teams and managed service providers.</small>
+            <a class="port-visit" href="https://getglowop.com" target="_blank" rel="noopener">
+              Visit getglowop.com
+              <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== HOW WE WORK ===== -->
+    <section class="approach" id="approach">
+      <div class="wrap">
+        <div class="ind-head reveal">
+          <div>
+            <p class="eyebrow label">How we work</p>
+            <h2>From scope to operate</h2>
+            <p class="ind-intro">Every engagement starts with a clear scope and a named point of contact. We keep the team small, the process direct, and the handoff documented.</p>
+          </div>
+        </div>
+
+        <div class="steps">
+          <article class="step reveal">
+            <span class="idx">01</span>
+            <h3>Scope</h3>
+            <p>A short discovery call and a written proposal with goals, timeline, and fixed pricing.</p>
+          </article>
+          <article class="step reveal">
+            <span class="idx">02</span>
+            <h3>Design &amp; build</h3>
+            <p>Architecture, security, and build milestones agreed up front, with regular progress updates.</p>
+          </article>
+          <article class="step reveal">
+            <span class="idx">03</span>
+            <h3>Deploy</h3>
+            <p>Private, tenant-isolated environments — on-premise, cloud, or hybrid — with documentation and handoff.</p>
+          </article>
+          <article class="step reveal">
+            <span class="idx">04</span>
+            <h3>Operate</h3>
+            <p>Ongoing maintenance, monitoring, and improvements under a managed agreement if you want us to run it.</p>
+          </article>
+        </div>
+
+        <p class="approach-note reveal"><strong>Engagements:</strong> fixed-scope builds, ongoing managed deployments, and advisory. Every project is covered by a written agreement.</p>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <p class="label reveal">About</p>
+        <div class="about-body">
+          <h2 class="reveal">Founder-led. Privately held.</h2>
+          <p class="reveal"><strong>Augmatic Holdings LLC</strong> is led by founder and Managing Member <strong>Brandon Sardelli</strong>, who directs strategy, product, and operations across the company — including its GLOW Ops SaaS platform for IT teams and managed service providers. The company builds in private environments, ships its own products, and works with a select group of partners and clients.</p>
+          <dl class="fact-grid reveal">
+            <div class="fact"><dt>Legal entity</dt><dd>Augmatic Holdings LLC</dd></div>
+            <div class="fact"><dt>Structure</dt><dd>New York single-member LLC, founder-led</dd></div>
+            <div class="fact"><dt>Established</dt><dd>2026 · New York</dd></div>
+            <div class="fact"><dt>Focus</dt><dd>Private AI hardware · SaaS · Mobile applications</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <div class="ink-band">
@@ -1013,7 +1315,7 @@
 
         <div>
           <h2 class="reveal">Let’s <em class="signal-foil">talk.</em></h2>
-          <p class="reveal">For project inquiries, proposals, and general questions.</p>
+          <p class="reveal">For project inquiries, proposals, and general questions. We reply within 1–2 business days.</p>
 
           <a class="contact-mail reveal" href="mailto:purchasing@augmaticholdings.com">
             purchasing@augmaticholdings.com
