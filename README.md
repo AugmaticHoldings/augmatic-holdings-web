@@ -31,9 +31,9 @@ Public site for **Augmatic Holdings LLC** → [augmaticholdings.com](https://aug
 | Privacy Policy | `/privacy` |
 | Terms of Service | `/terms` |
 
-Homepage is intentionally short (trimmed for clarity/conversion): **Hero (single email CTA) → What we do (3 cards + "Also built: AI agents" line) → Proof (single GLOW Ops card + one-line About) → Contact → Footer.** Don't re-add process-step cards, fact grids, chips, or duplicate product panels without asking.
+Homepage is intentionally short (trimmed for clarity/conversion): **Hero (single email CTA) → What we do (3 cards + "Also built: AI agents" line) → Consulting Services (4 numbered items 01–04 + Industries list) → Proof (single GLOW Ops card + one-line About) → Contact → Footer.** Don't re-add process-step cards, fact grids, chips, or duplicate product panels without asking.
 
-`/industries.html` is a redirect to `/#industries`. Top navigation is intentionally omitted — brand mark + theme toggle only. Legal pages are linked in the footer of every page.
+`/industries.html` is a redirect to `/#industries`, which is the **Industries we serve** block at the end of the Consulting Services section. Top navigation is intentionally omitted — brand mark + theme toggle only. Legal pages are linked in the footer of every page.
 
 ## Public-site rules
 

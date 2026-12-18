@@ -34,7 +34,7 @@
   "foundingDate": "2026",
   "email": "purchasing@augmaticholdings.com",
   "description": "Augmatic Holdings LLC is a New York private holdings company whose businesses augment, automate, and operate private AI hardware, private SaaS products, and private mobile applications.",
-  "knowsAbout": ["Private AI hardware", "Private SaaS products", "Private mobile applications", "AI agents"],
+  "knowsAbout": ["Private AI hardware", "Private SaaS products", "Private mobile applications", "AI agents", "Technology consulting", "AI automation", "Custom software development"],
   "areaServed": "US"
 }
 </script>
@@ -581,6 +581,62 @@
     color:var(--muted);
   }
 
+  /* ---------- CONSULTING SERVICES ---------- */
+  .consulting{padding:0 0 clamp(48px,7vh,84px)}
+  .cons-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:14px;
+  }
+  .cons-industries{
+    margin-top:clamp(30px,4vw,44px);
+  }
+  .cons-industries .eyebrow{margin-bottom:14px}
+  .cons-subhead{
+    margin:0;
+    font-weight:800;
+    font-size:clamp(1.45rem,2.6vw,2rem);
+    letter-spacing:-.035em;
+    line-height:1.1;
+  }
+  .ind-list{
+    list-style:none;
+    margin:18px 0 0;
+    padding:0;
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:12px;
+  }
+  .ind-item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:14px 16px;
+    border:1px solid var(--card-border);
+    border-radius:10px;
+    background:var(--card-bg);
+    box-shadow:var(--card-shadow);
+    font-size:.94rem;
+    font-weight:600;
+    letter-spacing:-.01em;
+    line-height:1.3;
+    color:var(--ink-2);
+    transition:border-color .3s var(--ease), transform .3s var(--ease), box-shadow .3s var(--ease);
+  }
+  .ind-item:hover{
+    border-color:rgba(0,202,252,.46);
+    transform:translateY(-2px);
+    box-shadow:var(--card-shadow-hover);
+  }
+  .ind-item::before{
+    content:"";
+    width:6px;height:6px;
+    flex:none;
+    border-radius:50%;
+    background:var(--cyan-deep);
+    box-shadow:0 0 10px rgba(0,202,252,.45);
+  }
+
   /* ---------- PORTFOLIO (proof) ---------- */
   .portfolio{padding:0 0 clamp(48px,7vh,84px)}
   .proof-card{
@@ -919,6 +975,7 @@
     .hero-standard-line{font-size:clamp(2.4rem,9vw,4rem)}
     .contact-grid{grid-template-columns:minmax(0,1fr);gap:18px}
     .ind-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .ind-list{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
 
   @media (max-width:760px){
@@ -926,6 +983,7 @@
     .brand-mark{width:32px;height:32px}
     .brand-name{font-size:1.12rem}
     .ind-grid{grid-template-columns:minmax(0,1fr)}
+    .cons-grid{grid-template-columns:minmax(0,1fr)}
     .foot-tagline{display:none}
     .foot-nav{width:100%;justify-content:space-between}
     .foot-meta{font-size:.54rem;letter-spacing:.1em}
@@ -1032,12 +1090,12 @@
       </div>
     </section>
 
-    <!-- ===== INDUSTRIES ===== -->
-    <section class="industries" id="industries">
+    <!-- ===== WHAT WE DO ===== -->
+    <section class="industries" id="what-we-do">
       <div class="wrap">
         <div class="ind-head reveal">
           <div>
-            <p class="eyebrow label">Industries</p>
+            <p class="eyebrow label">Focus areas</p>
             <h2>What we do</h2>
             <p class="ind-intro">Three focused areas — each built and operated for private use.</p>
           </div>
@@ -1064,6 +1122,60 @@
         </div>
 
         <p class="ind-note reveal"><strong>Also built:</strong> AI agents that autonomously perform tasks and handle repetitive work — monitoring email, sending messages, follow-ups and reminders, and workflow automation — with clear guardrails and human approval gates.</p>
+      </div>
+    </section>
+
+    <!-- ===== CONSULTING SERVICES ===== -->
+    <section class="consulting" id="consulting">
+      <div class="wrap">
+        <div class="ind-head reveal">
+          <div>
+            <p class="eyebrow label">Consulting Services</p>
+            <h2>Consulting services</h2>
+            <p class="ind-intro">Senior technical firepower for teams that need to move — scoped as fixed-scope projects or ongoing engagements.</p>
+          </div>
+        </div>
+
+        <div class="cons-grid">
+          <article class="ind-card reveal">
+            <span class="idx">01</span>
+            <h3>Technology Strategy &amp; Advisory</h3>
+            <p>Audits, roadmaps, and architecture reviews — clear, prioritized recommendations on systems, tooling, security, and what to build next.</p>
+          </article>
+
+          <article class="ind-card reveal">
+            <span class="idx">02</span>
+            <h3>AI &amp; Automation</h3>
+            <p>Private AI deployment, AI agents, and workflow automation that take on repetitive work with clear guardrails and human approval gates.</p>
+          </article>
+
+          <article class="ind-card reveal">
+            <span class="idx">03</span>
+            <h3>Custom Software Build</h3>
+            <p>Custom web, mobile, and internal applications built to spec and integrated with the back-office systems you already run.</p>
+          </article>
+
+          <article class="ind-card reveal">
+            <span class="idx">04</span>
+            <h3>Deployment &amp; Managed Operations</h3>
+            <p>Rollout, monitoring, hosting, maintenance, and ongoing support — we stay accountable after launch.</p>
+          </article>
+        </div>
+
+        <div class="cons-industries reveal" id="industries">
+          <p class="eyebrow label">Industries</p>
+          <h3 class="cons-subhead">Industries we serve</h3>
+          <ul class="ind-list">
+            <li class="ind-item">IT &amp; Managed Services</li>
+            <li class="ind-item">Professional Services</li>
+            <li class="ind-item">Small &amp; Mid-Size Business</li>
+            <li class="ind-item">Real Estate &amp; Property</li>
+            <li class="ind-item">Retail &amp; E-Commerce</li>
+            <li class="ind-item">Health &amp; Wellness</li>
+            <li class="ind-item">Nonprofits &amp; Ministries</li>
+            <li class="ind-item">Startups &amp; Founders</li>
+          </ul>
+        </div>
       </div>
     </section>
 
